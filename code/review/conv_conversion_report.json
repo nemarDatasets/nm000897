@@ -1,0 +1,658 @@
+{
+  "id": "mendeley_p74nyzt979",
+  "cid": "mendeley:p74nyzt979",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0,
+    "added_from_archive_listing": 22
+  },
+  "n_selected": 11,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12343,
+      "n_times_out": 12343,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12343,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 10.8,
+      "events_min_onset_s": 8.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1234.3,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12246,
+      "n_times_out": 12246,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12246,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 3.3,
+      "events_min_onset_s": 1.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1224.6,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12051,
+      "n_times_out": 12051,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12051,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 2,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 2,
+      "events_max_onset_s": 1195.8,
+      "events_min_onset_s": 7.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1205.1,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12331,
+      "n_times_out": 12331,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12331,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 8.6,
+      "events_min_onset_s": 7.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1233.1,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12338,
+      "n_times_out": 12338,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12338,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 10.8,
+      "events_min_onset_s": 9.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1233.8,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12280,
+      "n_times_out": 12280,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12280,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 5.6,
+      "events_min_onset_s": 3.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1228.0,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12288,
+      "n_times_out": 12288,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12288,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 7.9,
+      "events_min_onset_s": 5.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1228.8,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12331,
+      "n_times_out": 12331,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12331,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 5.2,
+      "events_min_onset_s": 4.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1233.1,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12323,
+      "n_times_out": 12323,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12323,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 5.6,
+      "events_min_onset_s": 4.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1232.3,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12254,
+      "n_times_out": 12254,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12254,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 4.3,
+      "events_min_onset_s": 3.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1225.4,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-breathing_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt"
+      ],
+      "source_files": 2,
+      "n_times_src": 12253,
+      "n_times_out": 12253,
+      "n_ch_src": 2,
+      "n_ch_out": 2,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12253,
+      "mne_n_ch": 2,
+      "notes": [
+        "one recording released as 2 files (raw730, raw850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (Mendeley Data record p74nyzt979 description: 'The sampling frequency of fNIRS is 10 Hz'; paper Adib et al. 2025 (doi:10.4103/jmss.jmss_48_24, PMC12105807, Data acquisition protocol): 'A sampling rate of 10 Hz was set for data recording')",
+        "events.tsv from the release Stimulus.txt of the subject (0/1 per line), read in Job g3c-p74n-insp2 and written through the dataset config (events_fixed): onset = (index of the first line of each run of 1s) / 10 Hz - 0.6 s, duration = length of that run of 1s / 10 Hz"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_fixed",
+      "events_expected": 1,
+      "events_replaced_stim_rows": 0,
+      "events_tsv": 1,
+      "events_max_onset_s": 3.8,
+      "events_min_onset_s": 2.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 1225.3,
+      "pos_dim": 0,
+      "n_channels": 2,
+      "types": {
+        "NIRSCWAMPLITUDE": 2
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "auto:folder": 11
+  },
+  "subjects": 11,
+  "subjects_census": "unknown",
+  "subjects_expected": 11,
+  "events_beyond_recording_ok": [],
+  "hours": 3.751,
+  "n_ok": 11,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 2.4,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        730.0,
+        850.0
+      ],
+      "confidence": "stated"
+    },
+    "sampling_frequency": {
+      "value": 10.0,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "Oxymap124 fNIRS system (NIR laboratory, University of Tehran)",
+      "confidence": "paper"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), 2 channels = one source-detector pair (S1-D1) x 730/850 nm; values = integer detector readings, unit not stated",
+      "confidence": "derived-from-data"
+    },
+    "layout": {
+      "value": "plain text, one value per line, one line per sample, one file per wavelength per subject (data/<n>/S1D1_<nm>.txt in data.zip); events in data/<n>/Stimulus.txt (0/1 per line)",
+      "confidence": "stated"
+    },
+    "montage": {
+      "value": "a single fNIRS channel at Fpz (10-20 system), source-detector distance 25 mm",
+      "confidence": "paper"
+    },
+    "events_timing": {
+      "value": "onset = first index of each run of 1s in Stimulus.txt / 10 Hz - 0.6 s; duration = run length / 10 Hz",
+      "confidence": "derived-from-data"
+    },
+    "licence": {
+      "value": "CC-BY-4.0",
+      "confidence": "stated"
+    }
+  }
+}

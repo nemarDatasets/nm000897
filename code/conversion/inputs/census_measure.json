@@ -1,0 +1,31 @@
+{
+ "cid": "mendeley:p74nyzt979",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/mendeley_p74nyzt979",
+ "time": "2026-11-05T21:14:51Z",
+ "recordings": [],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "txt": 66,
+  "ds_store": 12,
+  "tsv": 1,
+  "": 1
+ },
+ "n_files": 3,
+ "bytes": 9829169,
+ "n_entries": 80,
+ "bids_dirs": [],
+ "dup_skipped": 3,
+ "kind_counts": {
+  "generic": 64
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 64,
+ "state": "measured",
+ "seconds": 3.2,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

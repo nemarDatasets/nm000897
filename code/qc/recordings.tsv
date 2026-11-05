@@ -1,0 +1,12 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/nirs/sub-01_task-breathing_nirs.snirf	01	2	0da52bf7f842	0.942369	0.0125366	0.0	0.0	0.0	3.27102	-0.79	-1.73	0.23
+sub-02/nirs/sub-02_task-breathing_nirs.snirf	02	2	0da52bf7f842	0.98442	0.114495	0.0	0.0	0.0	3.10813	0.05	1.57	-0.86
+sub-03/nirs/sub-03_task-breathing_nirs.snirf	03	2	0da52bf7f842	0.962564	0.0730429	0.0	0.0	0.0	3.15379	-0.39	0.23	-0.55
+sub-04/nirs/sub-04_task-breathing_nirs.snirf	04	2	0da52bf7f842	0.984687	0.0659942	0.0	0.0	0.0	3.27227	0.06	0.0	0.24
+sub-05/nirs/sub-05_task-breathing_nirs.snirf	05	2	0da52bf7f842	0.981286	0.0765081	0.0	0.0	0.0	3.31181	-0.01	0.34	0.5
+sub-06/nirs/sub-06_task-breathing_nirs.snirf	06	2	0da52bf7f842	0.976472	0.0305466	0.0	0.0	0.0	3.41781	-0.11	-1.14	1.21
+sub-07/nirs/sub-07_task-breathing_nirs.snirf	07	2	0da52bf7f842	0.981882	0.072347	0.0	0.0	0.0	3.10695	0.0	0.21	-0.86
+sub-08/nirs/sub-08_task-breathing_nirs.snirf	08	2	0da52bf7f842	0.939425	0.0235742	0.0	0.0	0.0	3.04922	-0.85	-1.37	-1.25
+sub-09/nirs/sub-09_task-breathing_nirs.snirf	09	2	0da52bf7f842	0.996207	0.09964	0.0	0.0	0.0	3.51546	0.29	1.09	1.86
+sub-10/nirs/sub-10_task-breathing_nirs.snirf	10	2	0da52bf7f842	0.994446	0.0451111	0.0	0.0	0.0	3.23661	0.25	-0.67	0.0
+sub-11/nirs/sub-11_task-breathing_nirs.snirf	11	2	0da52bf7f842	0.987523	0.0491089	0.0	0.0	0.0	3.16613	0.11	-0.55	-0.47

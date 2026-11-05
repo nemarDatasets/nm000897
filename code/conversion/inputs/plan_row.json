@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_p74nyzt979",
+ "cid": "mendeley:p74nyzt979",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "txt",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "",
+ "format": "txt",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/mendeley_p74nyzt979",
+ "title": "fNIRS-Respiration-ECG"
+}
