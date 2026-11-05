@@ -1,0 +1,29 @@
+{
+  "Name": "Single-channel forehead fNIRS with ECG and respiration during paced breathing (Adib et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Adub, Navid"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/p74nyzt979.1",
+    "https://data.mendeley.com/datasets/p74nyzt979",
+    "https://doi.org/10.4103/jmss.jmss_48_24"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "aa4f7f81e7",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/p74nyzt979.1",
+      "URL": "https://data.mendeley.com/datasets/p74nyzt979"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.4103/jmss.jmss_48_24)."
+}

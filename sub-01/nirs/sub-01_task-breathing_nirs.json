@@ -1,0 +1,71 @@
+{
+  "TaskName": "breathing",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 2,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 1234.3,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIR laboratory, University of Tehran",
+  "ManufacturersModelName": "Oxymap124",
+  "TaskDescription": "Paced (controlled) breathing task (paper Adib et al. 2025, Task): 60 s rest, a 250 s breathing-control block, 30 s rest, a second 250 s breathing-control block, then the same sequence repeated; participants inhaled and exhaled following a vertical bar and inhale/exhale text on a screen, at respiration intervals of 3.5, 4.75, 6, 7.25 and 8.5 s (each 50 s step at a constant rate). ECG (lead I, AD8232) and respiration (chest-band strain gauge) were recorded at the same time (not converted, see README).",
+  "NIRSPlacementScheme": "one source-detector pair at Fpz (10-20 system), source-detector distance 25 mm (paper Adib et al. 2025)",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        730.0,
+        850.0
+      ],
+      "Confidence": "stated",
+      "Source": "release data.zip file names data/<n>/S1D1_730.txt and S1D1_850.txt (11 subject folders, Job g3c-p74n-insp); paper Adib et al. 2025, J Med Signals Sens, doi:10.4103/jmss.jmss_48_24 (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12105807/fullTextXML, Data acquisition protocol)",
+      "Quote": "This system uses light sources emitting at wavelengths of 730 nm and 850 nm.",
+      "Note": "the queue notes call the two files 'raw single-channel FpZ intensity at 730 and 850 nm'"
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "Mendeley Data public API https://data.mendeley.com/public-api/datasets/p74nyzt979 (description); paper PMC12105807 Data acquisition protocol",
+      "Quote": "The sampling frequency of fNIRS is 10 Hz (Mendeley description); A sampling rate of 10 Hz was set for data recording. (paper)",
+      "Note": "12051-12343 samples per subject = 1205-1234 s, consistent with the paper protocol (60 + 250 + 30 + 250 s, repeated = 1180 s, plus margins)"
+    },
+    "device": {
+      "Value": "Oxymap124 fNIRS system (NIR laboratory, University of Tehran)",
+      "Confidence": "paper",
+      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12105807/fullTextXML (Methods > Data acquisition protocol)",
+      "Quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
+      "Note": "the Mendeley record names no device for fNIRS; it states ECG 'recorded using a standard lead I configuration with the AD8232 bio-potential sensor' and respiration 'with a chest band'"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), 2 channels = one source-detector pair (S1-D1) x 730/850 nm; values = integer detector readings, unit not stated",
+      "Confidence": "derived-from-data",
+      "Source": "release data.zip S1D1_730.txt / S1D1_850.txt, read in Job g3c-p74n-insp2 (log logs/g3c-p74n-insp2.log)",
+      "Quote": "subject 1: S1D1_730 lines 12343 min 16431 max 23479; S1D1_850 lines 12343 min 7819 max 19747 (integers, no zeros); all 11 subjects 7219-30438",
+      "Note": "the Mendeley categories and file names give fNIRS; the release also has S1D1_HbO.txt / S1D1_HbR.txt (values 9.98-10.03, method and unit not stated), not converted"
+    },
+    "layout": {
+      "Value": "plain text, one value per line, one line per sample, one file per wavelength per subject (data/<n>/S1D1_<nm>.txt in data.zip); events in data/<n>/Stimulus.txt (0/1 per line)",
+      "Confidence": "stated",
+      "Source": "release data.zip (Mendeley file data.zip, sha256 59cda0a27b934ecee3a3149a8d88fa34653c24e2b54213cdc7b94b593d4cd8dc), Jobs g3c-p74n-insp and g3c-p74n-insp2",
+      "Quote": "data/9/S1D1_850.txt lines 12253 | 18730 | 19002 | 19329 ...; Stimulus values {0: 12318, 1: 27}, transitions [87, 114] (subject 1)"
+    },
+    "montage": {
+      "Value": "a single fNIRS channel at Fpz (10-20 system), source-detector distance 25 mm",
+      "Confidence": "paper",
+      "Source": "Mendeley description; paper PMC12105807 Data acquisition protocol",
+      "Quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10-20 system with an inter source-detector distance of 25 mm was utilized (paper); data from a single fNIRS channel (FpZ) (Mendeley)"
+    },
+    "events_timing": {
+      "Value": "onset = first index of each run of 1s in Stimulus.txt / 10 Hz - 0.6 s; duration = run length / 10 Hz",
+      "Confidence": "derived-from-data",
+      "Source": "Mendeley description + Stimulus.txt line counts (Job g3c-p74n-insp2)",
+      "Quote": "The respiratory task begins when the first \"1\" appears in the \"stimulus\" file. Note that the fNIRS recording starts with a 0.6-second delay, so this should be considered in your processing.",
+      "Note": "Stimulus.txt has fNIRS lines + 2 in every subject (e.g. 12345 vs 12343), so its rate is taken as 10 Hz (not stated)"
+    },
+    "licence": {
+      "Value": "CC-BY-4.0",
+      "Confidence": "stated",
+      "Source": "Mendeley Data public API https://data.mendeley.com/public-api/datasets/p74nyzt979 data_licence",
+      "Quote": "\"short_name\": \"CC BY 4.0\", \"url\": \"http://creativecommons.org/licenses/by/4.0\""
+    }
+  }
+}
