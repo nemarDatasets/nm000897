@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Adub, Navid": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/p74nyzt979.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.4103/jmss.jmss_48_24",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000897",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000897",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Single-channel forehead fNIRS with ECG and respiration during paced breathing (Adib et al. 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "3.30 MB (12 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Single-channel forehead functional near-infrared spectroscopy (fNIRS) recordings acquired at Fpz with a 25 mm source-detector distance at 730 nm and 850 nm and 10 Hz sampling, from 11 healthy adults performing a paced breathing task. The release also includes ECG and chest-band respiration signals, intended for joint heart rate and respiratory rate extraction from fNIRS. This copy converts the raw light-intensity recordings and stimulus events to BIDS-NIRS (SNIRF).",
+  "methods_description": "Data were recorded with the Oxymap124 continuous-wave fNIRS system at 10 Hz from a single forehead channel (Fpz, 10-20 system, 25 mm source-detector separation) at 730 and 850 nm. Participants performed a paced breathing task. ECG (lead I, AD8232) and chest-band respiration were recorded alongside. Raw intensities were converted to SNIRF without filtering or resampling, and stimulus onsets were written to events files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Respiration",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
+    },
+    {
+      "term": "paced breathing"
+    },
+    {
+      "term": "heart rate"
+    }
+  ],
+  "source_hash": "210fe225ec296ce52880bdd5ed558d442c266b6ede25dceb2cfbc713bc05b9c0"
+}
