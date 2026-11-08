@@ -25,5 +25,9 @@
       "URL": "https://data.mendeley.com/datasets/p74nyzt979"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.4103/jmss.jmss_48_24)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.4103/jmss.jmss_48_24).",
+  "EthicsApprovals": [
+    "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health.",
+    "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102"
+  ]
 }

@@ -1,3 +1,10 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit e41847458629; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.4103_jmss.jmss_48_24.pdf, 10.4103_jmss.jmss_48_24.txt, LICENSE.txt (CC-BY-NC-SA).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (3 files, 9,829,169 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot aa4f7f81e7, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

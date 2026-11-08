@@ -55,6 +55,111 @@
       "confidence": "stated",
       "source": "Mendeley Data public API https://data.mendeley.com/public-api/datasets/p74nyzt979 data_licence",
       "quote": "\"short_name\": \"CC BY 4.0\", \"url\": \"http://creativecommons.org/licenses/by/4.0\""
+    },
+    "device.make": {
+      "value": "NIR laboratory, University of Tehran (in-house)",
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
+      "note": "paper/report match verdict disagree: the deposited data show NIR laboratory, University of Tehran; the data were kept"
+    },
+    "device.model": {
+      "value": "Oxymap124",
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        730,
+        850
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "This system uses light sources emitting at wavelengths of 730 nm and 850 nm.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "A sampling rate of 10 Hz was set for data recording.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 1,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system with an inter source-detector distance of 25 mm was utilized",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": 25,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system with an inter source-detector distance of 25 mm was utilized",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Fpz"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "forehead (prefrontal midline)"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 15,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10 (paper/report match 2026-11-08)",
+      "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
+      "note": "paper/report match verdict disagree: the deposited data show 11; the data were kept (the release holds 11)"
+    },
+    "participants.age_mean": {
+      "value": 27,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10 (paper/report match 2026-11-08)",
+      "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 3.1,
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10 (paper/report match 2026-11-08)",
+      "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10 (paper/report match 2026-11-08)",
+      "quote": "with an average age of 27 (±3.1) years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10 (paper/report match 2026-11-08)",
+      "quote": "were obtained from a group of 15 healthy adult males and females",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

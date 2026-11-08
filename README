@@ -64,6 +64,8 @@ Acquisition facts that the recording files do not state, with where each value c
 - The intensity unit is not stated (channels.tsv units n/a).
 - Event onsets depend on the depositors' note that the fNIRS recording starts 0.6 s after the stimulus file; the Stimulus.txt rate (10 Hz) is derived from its line count, not stated.
 - The associated paper (Adib et al. 2025, J Med Signals Sens, doi:10.4103/jmss.jmss_48_24) does not cite this Mendeley record; the link is by the same author, institution (University of Tehran), single Fpz channel at 730/850 nm and 10 Hz, ECG with AD8232 and chest-band respiration with 100 ECG samples per respiration sample.
+- Paper/report check, device.make: the paper states NIR laboratory, University of Tehran (in-house) (doi:10.4103/jmss.jmss_48_24, Materials and Methods > Data acquisition protocol, paragraph 11); the deposited data show NIR laboratory, University of Tehran. The data were kept as released (raw data are the reference).
+- Paper/report check, participants.n: the paper states 15 (doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10); the deposited data show 11 (match note: the release holds 11). The data were kept as released (raw data are the reference).
 
 ## Optode positions
 
@@ -88,3 +90,16 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+
+## Paper and verification
+
+- Paper: Navid Adib (first author) (2025). Enhanced Joint Heart and Respiratory Rates Extraction from Functional Near-infrared Spectroscopy Signals Using Cumulative Curve Fitting Approximation. Journal of Medical Signals & Sensors. https://doi.org/10.4103/jmss.jmss_48_24
+- Association with this dataset: confirmed (data statement: Mendeley 'fNIRS-Respiration-ECG' (10.17632/p74nyzt979.1): single Fpz channel with ECG and respiration during a respiratory task, 10 Hz / deposit [...]; N: 15 healthy adults / deposit 11 sub-* folders (release has 11 subjects); task: paced breathing / respiratory task / deposit TaskName breathing; device: Oxymap124 (NIR laboratory, University of Tehran), 730/850 nm, 10 Hz, one channel at Fpz, 25 mm / deposit Oxymap124; 1 source, 1 detector; 730/850; 10 Hz; authors: Navid Adib (first author) / deposit Authors: Adub, Navid (spelling as in the Mendeley record)).
+- Checked against this deposit at commit e41847458629 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.4103_jmss.jmss_48_24.pdf, sourcedata/paper/10.4103_jmss.jmss_48_24.txt (CC-BY-NC-SA; see sourcedata/paper/LICENSE.txt).
+- Agrees (4): device.model (Oxymap124); device.wavelengths_nm (730, 850); device.sampling_rate_hz (10); placement.n_channels (1).
+- Filled in from the paper (1): EthicsApprovals = The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the [...] in dataset_description.json (doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.sd_distance_mm (25); placement.system (10-20); placement.anchors_10_20 (Fpz); placement.regions (forehead (prefrontal midline)); participants.age_mean (27); participants.age_sd (3.1); participants.age_unit (years); participants.population (adults).
+- Disagrees (2): device.make: deposit NIR laboratory, University of Tehran, paper NIR laboratory, University of Tehran (in-house); participants.n: deposit 11, paper 15. The data were kept; see Known issues.
+- Ethics (paper): "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health." "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102" (doi:10.4103/jmss.jmss_48_24, Materials and Methods > Participants, paragraph 10); consent: "All participants were fully informed about the experiment and provided written consent before the commencement of the study.".
+- Not filled (the deposit already states a value, kept): NIRSPlacementScheme.
