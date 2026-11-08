@@ -1,9 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Single-channel forehead fNIRS with ECG and respiration during paced breathing (Adib et al. 2025)",
+  "description": "Single-channel forehead (Fpz) functional near-infrared spectroscopy (fNIRS) recordings from 11 healthy adults during paced breathing, acquired at 10 Hz with 730 nm and 850 nm light sources. The associated paper reports 15 healthy adults, of whom 11 are included in the released data. The release also includes ECG and chest-band respiration signals, which were not converted in this BIDS copy. This BIDS-NIRS (SNIRF) copy contains raw continuous-wave intensities and stimulus events, supporting work on heart and respiratory rate extraction from fNIRS signals.",
+  "methods_description": "Data were recorded with the Oxymap124 fNIRS system at the University of Tehran, using one channel at Fpz (10-20 system) with a 25 mm source-detector distance, 730 and 850 nm wavelengths, and a 10 Hz sampling rate. Participants performed a paced breathing task, with ECG (AD8232, lead I) and chest-band respiration recorded alongside. Raw intensity text tables were converted to SNIRF 1.1 and the stimulus file to events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Adub, Navid": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Respiration",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "paced breathing"
+    },
+    {
+      "term": "heart rate"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/p74nyzt979.1",
@@ -26,49 +57,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Single-channel forehead fNIRS with ECG and respiration during paced breathing (Adib et al. 2025)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "3.30 MB (12 files)"
+    "16.26 MB (15 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Single-channel forehead functional near-infrared spectroscopy (fNIRS) recordings acquired at Fpz with a 25 mm source-detector distance at 730 nm and 850 nm and 10 Hz sampling, from 11 healthy adults performing a paced breathing task. The release also includes ECG and chest-band respiration signals, intended for joint heart rate and respiratory rate extraction from fNIRS. This copy converts the raw light-intensity recordings and stimulus events to BIDS-NIRS (SNIRF).",
-  "methods_description": "Data were recorded with the Oxymap124 continuous-wave fNIRS system at 10 Hz from a single forehead channel (Fpz, 10-20 system, 25 mm source-detector separation) at 730 and 850 nm. Participants performed a paced breathing task. ECG (lead I, AD8232) and chest-band respiration were recorded alongside. Raw intensities were converted to SNIRF without filtering or resampling, and stimulus onsets were written to events files.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "Respiration",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
-    },
-    {
-      "term": "paced breathing"
-    },
-    {
-      "term": "heart rate"
-    }
-  ],
-  "source_hash": "210fe225ec296ce52880bdd5ed558d442c266b6ede25dceb2cfbc713bc05b9c0"
+  "source_hash": "5ab69f2c81b4ac0169f423029418f258d4c2b7abbb1c32080f9f1f49b326947d"
 }
