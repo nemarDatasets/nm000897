@@ -2,7 +2,7 @@
 
 - Paper: Navid Adib (first author) (2025). Enhanced Joint Heart and Respiratory Rates Extraction from Functional Near-infrared Spectroscopy Signals Using Cumulative Curve Fitting Approximation. Journal of Medical Signals & Sensors. https://doi.org/10.4103/jmss.jmss_48_24
 - Association: confirmed (data statement: Mendeley 'fNIRS-Respiration-ECG' (10.17632/p74nyzt979.1): single Fpz channel with ECG and respiration during a respiratory task, 10 Hz / deposit [...]; N: 15 healthy adults / deposit 11 sub-* folders (release has 11 subjects); task: paced breathing / respiratory task / deposit TaskName breathing; device: Oxymap124 (NIR laboratory, University of Tehran), 730/850 nm, 10 Hz, one channel at Fpz, 25 mm / deposit Oxymap124; 1 source, 1 detector; 730/850; 10 Hz; authors: Navid Adib (first author) / deposit Authors: Adub, Navid (spelling as in the Mendeley record)).
-- Match made by the facts lane against commit e4184745862916e4b63b7701813a715bc8c78db0; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit e41847458629 of this dataset.
 - Licence of the copy used: CC-BY-NC-SA.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
