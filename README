@@ -1,4 +1,6 @@
-# Single-channel forehead fNIRS with ECG and respiration during paced breathing (Adib et al. 2025)
+# Single-channel forehead fNIRS with ECG and respiration during paced breathing in healthy adults (Adib et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.4103%2Fjmss.jmss__48__24-blue)](https://doi.org/10.4103/jmss.jmss_48_24)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
