@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-channel forehead fNIRS with ECG and respiration during paced breathing in healthy adults (Adib et al. 2025)",
-  "description": "Single-channel forehead functional near-infrared spectroscopy (fNIRS) recordings at Fpz from 11 healthy adults performing a paced breathing task. Raw continuous-wave light intensities at 730 nm and 850 nm were sampled at 10 Hz, with event markers for the respiratory task. Simultaneously recorded ECG and chest-band respiration from the original release are not included in this BIDS conversion and remain available from the source repository. The release accompanies work on joint heart and respiratory rate extraction from fNIRS signals (Adib et al. 2025), and was converted to BIDS-NIRS (SNIRF). The source repository lists the creator as 'Adub, Navid'; the associated paper's first author is 'Adib', so the spelling should be verified by the maintainers.",
-  "methods_description": "Data were acquired with the Oxymap124 fNIRS system using a single channel at Fpz (10-20 system) with a 25 mm source-detector distance, at 730 nm and 850 nm and a 10 Hz sampling rate. Participants performed a paced breathing task. ECG and chest-band respiration were recorded in the original release but not converted. The paper reports 15 participants, of whom 11 are in the public release and this conversion.",
+  "description": "Single-channel forehead functional near-infrared spectroscopy (fNIRS) recordings at Fpz, collected from 11 healthy adults during paced breathing. The release provides raw continuous-wave light intensities at 730 nm and 850 nm sampled at 10 Hz, together with task event timing. Simultaneous ECG and respiration signals were collected in the original release. The data were converted to BIDS-NIRS (SNIRF) and support work on joint heart and respiratory rate extraction from fNIRS signals.",
+  "methods_description": "Data were acquired with the Oxymap124 fNIRS system, using one channel at Fpz (10-20 system) with a 25 mm source-detector distance. Light sources emitted at 730 nm and 850 nm, and data were sampled at 10 Hz. Participants performed a paced breathing task, and stimulus timing was recorded in a Stimulus file. ECG (lead I, AD8232) and chest-band respiration were recorded as external sensor signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,17 +22,17 @@
       "term": "paced breathing"
     },
     {
-      "term": "Heart Rate",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006339"
-    },
-    {
-      "term": "respiratory rate"
+      "term": "respiration"
     },
     {
       "term": "Electrocardiography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Heart Rate",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006339"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "0e10a0a685803368e7b5f6b042484e47ecd677040566c106ba703f454c4293ba"
+  "source_hash": "5a7caf2b7a002293397d242f48fb085f2d0b0155be3b261cf8b5aeedc369a016"
 }
