@@ -1,5 +1,5 @@
 {
-  "Name": "Single-channel forehead fNIRS with ECG and respiration during paced breathing in healthy adults (Adib et al. 2025)",
+  "Name": "fNIRS-Respiration-ECG: Breathing-related measurements",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
