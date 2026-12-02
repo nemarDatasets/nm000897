@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS-Respiration-ECG: Breathing-related measurements",
+  "Name": "fNIRS-Respiration-ECG",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -21,7 +21,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/p74nyzt979.1",
+      "DOI": "10.17632/p74nyzt979.1",
       "URL": "https://data.mendeley.com/datasets/p74nyzt979"
     }
   ],
@@ -30,5 +30,5 @@
     "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health.",
     "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
