@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS-Respiration-ECG: Breathing-related measurements",
-  "description": "Single-channel forehead (Fpz) functional near-infrared spectroscopy (fNIRS) recordings acquired at 730 nm and 850 nm during paced breathing in healthy adults, converted to BIDS-NIRS (SNIRF). The release contains raw continuous-wave light intensities and breathing-task event timing for 11 subjects (about 3.75 hours in total). Simultaneous ECG and respiration signals exist in the source release but were not converted.",
-  "methods_description": "Data were recorded with the Oxymap124 fNIRS system at 10 Hz from one channel at Fpz (10-20 system) with a 25 mm source-detector distance, using 730 nm and 850 nm light sources. Participants performed a paced breathing task. Stimulus timing was converted to events, with the 0.6 s recording delay accounted for. ECG (lead I, AD8232) and chest-band respiration were also recorded in the source release.",
+  "title": "fNIRS-Respiration-ECG",
+  "description": "Single-channel functional near-infrared spectroscopy (fNIRS) recordings acquired at the forehead (Fpz) during a breathing task, converted to BIDS-NIRS (SNIRF). The data include raw continuous-wave light intensities at 730 nm and 850 nm sampled at 10 Hz from 11 healthy adults (the associated paper reports 15 participants, of whom 11 are in the public release). The release supports extraction of joint heart and respiratory rates from fNIRS signals. Concurrent ECG and chest-band respiration recordings exist in the source release but are not converted here.",
+  "methods_description": "fNIRS data were recorded with the Oxymap124 system (NIR laboratory, University of Tehran) using a single channel at Fpz (10-20 system) with a 25 mm source-detector distance, wavelengths of 730 and 850 nm, and a 10 Hz sampling rate. Stimulus markers were converted to events. Raw intensity text files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Respiration",
+      "term": "respiration"
+    },
+    {
+      "term": "Heart Rate",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006339"
     },
     {
-      "term": "paced breathing"
-    },
-    {
-      "term": "electrocardiography"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "breathing task"
     }
   ],
   "related_identifiers": [
@@ -61,13 +58,11 @@
     "nirs"
   ],
   "sizes": [
-    "16.26 MB (15 files)"
+    "19.57 MB (26 files)"
   ],
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -76,5 +71,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3f7435c452b469d5220f7446d14876f4d01be50c3d68ddf5c712c811b37ec4f9"
+  "source_hash": "40032e0937e0e85ab01dced7edd2ce4facc43a93fb988c782711f800c54445fb"
 }
