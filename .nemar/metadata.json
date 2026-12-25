@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS-Respiration-ECG",
-  "description": "Single-channel (Fpz) functional near-infrared spectroscopy recordings from 11 healthy adults during a breathing task. The data are raw continuous-wave light intensities at 730 nm and 850 nm, sampled at 10 Hz with the Oxymap124 system. They were originally released with simultaneous ECG and respiration signals to support joint heart-rate and respiratory-rate extraction. This copy is converted to BIDS-NIRS (SNIRF), with the stimulus markers written as events.",
-  "methods_description": "fNIRS was recorded with the Oxymap124 system (NIR laboratory, University of Tehran) from a single channel at Fpz (10-20 system) with a 25 mm source-detector separation. Wavelengths were 730 and 850 nm, sampled at 10 Hz. ECG (lead I, AD8232) and chest-band respiration were recorded alongside but are not converted in this copy.",
+  "description": "A single-channel functional near-infrared spectroscopy (fNIRS) dataset recorded at the forehead (Fpz) from 11 healthy adults during a breathing task. Raw continuous-wave light intensities at 730 nm and 850 nm were sampled at 10 Hz. Stimulus events are included. Simultaneous ECG and respiration signals were recorded in the original release. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data deposit.",
+  "methods_description": "fNIRS was recorded with the Oxymap124 system (NIR laboratory, University of Tehran) using one source-detector channel at Fpz with a 25 mm separation. Wavelengths were 730 and 850 nm and the sampling rate was 10 Hz. ECG (lead I, AD8232) and chest-band respiration were recorded in parallel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,20 +19,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Respiration",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
+      "term": "respiration"
     },
     {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "heart rate extraction"
+      "term": "electrocardiography"
     },
     {
       "term": "breathing task"
+    },
+    {
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -74,8 +70,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "8b579bc1cd924f776a3b193ae8b1c2f05aafa6070388ac8f780ad07ad76785e0"
+  "source_hash": "aef394e23b00087701f502157aa71825bae3dceec90601f88f7893b698c91b38"
 }
