@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS-Respiration-ECG",
-  "description": "A BIDS-NIRS conversion of a public forehead fNIRS dataset with respiratory task markers from 11 participants. It contains continuous single-channel SNIRF recordings (one source-detector pair at Fpz, 730 and 850 nm, 10 Hz) totalling about 3.75 hours. ECG and respiration waveforms and derived haemoglobin tables remain at the original source.",
-  "methods_description": "Raw fNIRS intensities were recorded at 10 Hz from a single source-detector pair at Fpz (730 and 850 nm, 25 mm separation) with an Oxymap124 system during a breathing task. Task markers were converted to BIDS events, with onsets shifted by the 0.6 s fNIRS delay stated in the source record.",
+  "title": "fNIRS-Respiration-ECG (Adub, 2024)",
+  "description": "This dataset provides raw forehead functional near-infrared spectroscopy (fNIRS) recordings from 11 participants performing a respiratory (breathing) task. It contains continuous single-channel intensity data at 730 and 850 nm from a source-detector pair at Fpz, sampled at 10 Hz, with respiratory task event markers. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release; ECG and respiration waveforms remain at the source.",
+  "methods_description": "Continuous-wave fNIRS was recorded at Fpz with a single source-detector pair (25 mm separation) at 730 and 850 nm using an Oxymap124 system, sampled at 10 Hz. Participants performed a breathing task, with task markers stored as events. Onsets were corrected for a 0.6 s fNIRS delay.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
       "term": "respiration"
     },
     {
-      "term": "heart rate"
+      "term": "breathing task"
     },
     {
       "term": "forehead"
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0d5842590c3458f986f6f45de0413558b8b90d750a9cfa91d46e24e7e60a2aed"
+  "source_hash": "a88ddaae0c64ac7b064751f2a9890cdd22841c936b7be87c7648451cb41583f0"
 }
