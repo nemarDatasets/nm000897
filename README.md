@@ -15,6 +15,10 @@ All 11 participant folders in the single source archive contribute one continuou
 
 The current tree omits the original `data.zip` and all native text files, including acquisition timestamps. The conversion excludes the 11 ECG and respiration tables (`external_sensor.txt`), the 22 derived haemoglobin tables (`S1D1_HbO.txt` and `S1D1_HbR.txt`) and macOS metadata. The SNIRF date and time fields read `unknown`. Earlier commits referenced the original archive.
 
+## File layout
+
+Each participant directory contains a `nirs` directory with one SNIRF recording, a recording sidecar, channels, optodes, coordinate metadata and events. The root participant table lists the 11 labels. The derivatives directory contains a template montage and a NeuralReport quality summary.
+
 ## Events
 
 `task-breathing` denotes the respiratory task. The 11 `Stimulus.txt` files yield 12 marker pulses. The first pulse in each recording marks `respiratory_task_start`. One additional pulse is labelled `stimulus` because its meaning is unspecified. Durations measure pulse width. The conversion assumes a 10 Hz marker rate because each marker series has two more samples than its intensity series. Onsets subtract the 0.6 s fNIRS delay stated in the source record.

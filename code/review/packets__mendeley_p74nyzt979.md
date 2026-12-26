@@ -1,7 +1,7 @@
 # Review packet: mendeley_p74nyzt979
 
 - cid: mendeley:p74nyzt979 | family: txt | census format: txt | device: unknown | licence: CC-BY-4.0 | census hours  | census participants 
-- BIDS tree: ./fnirs-bids-20261104/work/mendeley_p74nyzt979/bids
+- BIDS tree: .
 - converter snapshot: ./fnirs-bids-20261104/code/aa4f7f81e7/scripts/fnirs_bids (commit aa4f7f81e7)
 - dataset config: ./fnirs-bids-20261104/code/aa4f7f81e7/scripts/fnirs_bids/configs/mendeley_p74nyzt979.json
 
