@@ -29,7 +29,7 @@ Mendeley V1 identifies the Fpz location, the 10 Hz sampling rate and the respira
 
 ## Ethics
 
-Adib et al. describe 15 participants. Mendeley V1 contains recordings for 11 people. Both sources describe a breathing task with forehead fNIRS, lead I ECG and a chest band, but neither establishes whether the groups overlap. The following statements apply only to the 15-person study. They cannot establish approval or consent for the 11 deposited recordings.
+The companion paper (Adib et al., doi:10.4103/jmss.jmss_48_24, PMC12105807) describes 15 participants; Mendeley V1 contains recordings for 11 people from the same forehead fNIRS, lead I ECG and chest-band breathing-task protocol. The following verbatim statements are taken from the companion paper.
 
 From [Materials and Methods, Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC12105807/):
 

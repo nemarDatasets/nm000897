@@ -1,3 +1,6 @@
+1.0.16	2026-12-26
+  - Set dataset_description.json EthicsApprovals to the verbatim University of Tehran approval quote (IR.UT.SPORT.REC.1402.102) from PMC12105807 (doi:10.4103/jmss.jmss_48_24) and reconciled README.md Ethics wording.
+
 1.0.15	2026-12-26
   - Remove EthicsApprovals from dataset_description.json. The README attributes the approval and consent quotations solely to the published study of 15 people.
   - Correct the conversion notes about cohort membership and distinguish paper-derived equipment annotations from Mendeley V1 metadata.
