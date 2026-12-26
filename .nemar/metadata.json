@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS-Respiration-ECG",
-  "description": "A single-channel functional near-infrared spectroscopy (fNIRS) dataset recorded at the forehead (Fpz) from 11 healthy adults during a breathing task. Raw continuous-wave light intensities at 730 nm and 850 nm were sampled at 10 Hz. Stimulus events are included. Simultaneous ECG and respiration signals were recorded in the original release. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data deposit.",
-  "methods_description": "fNIRS was recorded with the Oxymap124 system (NIR laboratory, University of Tehran) using one source-detector channel at Fpz with a 25 mm separation. Wavelengths were 730 and 850 nm and the sampling rate was 10 Hz. ECG (lead I, AD8232) and chest-band respiration were recorded in parallel.",
+  "description": "A BIDS-NIRS conversion of a public forehead fNIRS dataset containing raw continuous-wave intensities at 730 and 850 nm from a single source-detector pair at Fpz, recorded at 10 Hz in 11 participants during a respiratory (breathing) task. Task markers are provided as events. ECG and respiration waveforms and derived haemoglobin tables remain in the original source archive.",
+  "methods_description": "Single-channel forehead fNIRS (one source-detector pair at Fpz, 25 mm separation, 730 and 850 nm) was recorded at 10 Hz with an Oxymap124 system during a breathing task. Unscaled integer intensities were converted to SNIRF. Stimulus marker pulses were converted to events with onsets corrected for the 0.6 s fNIRS delay stated in the source record.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,13 @@
       "term": "respiration"
     },
     {
-      "term": "electrocardiography"
-    },
-    {
       "term": "breathing task"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "heart rate"
+    },
+    {
+      "term": "forehead"
     }
   ],
   "related_identifiers": [
@@ -40,7 +40,7 @@
     {
       "identifier": "10.4103/jmss.jmss_48_24",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000897",
@@ -59,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "19.57 MB (26 files)"
+    "10.19 MB (24 files)"
   ],
   "formats": [
     ".html",
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "aef394e23b00087701f502157aa71825bae3dceec90601f88f7893b698c91b38"
+  "source_hash": "238ad9aabed4d905df30929441d3ca880ed9925a109ab6fbf50a406dd3814446"
 }
