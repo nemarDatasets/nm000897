@@ -1,7 +1,7 @@
 {
  "cid": "mendeley:p74nyzt979",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/mendeley_p74nyzt979",
+ "target_dir": "./fnirs-bids-20261104/raw/mendeley_p74nyzt979",
  "time": "2026-11-05T21:14:51Z",
  "recordings": [],
  "sidecars": [],

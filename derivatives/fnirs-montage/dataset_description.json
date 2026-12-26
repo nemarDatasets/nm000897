@@ -1,5 +1,5 @@
 {
-  "Name": "fnirs-montage: optode placements of nm000897 stated in its paper text (T7p)",
+  "Name": "Template Fpz placement for fNIRS-Respiration-ECG",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [

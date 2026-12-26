@@ -1,6 +1,6 @@
-# fnirs-montage derivative of nm000897 (tier T7p: placements stated in the paper text)
+# Fpz placement for fNIRS-Respiration-ECG
 
-The recordings of this dataset carry no optode positions. This derivative (geomd0_v13, base commit `c101177c51f290be6c7492c9493cf20b70e738a8`, refs/remotes/origin/main of the paper-lane clone) records the placements the dataset's own paper text and README state, with the quoted line, file and line number as evidence. Raw files are not modified.
+The montage uses a template Fpz position. The raw recordings have no measured optode coordinates. File and line citations refer to the historical conversion inputs at commit `c101177c51f290be6c7492c9493cf20b70e738a8`. The paper is available at https://doi.org/10.4103/jmss.jmss_48_24.
 
 ## Tier T7p (heuristic)
 

@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = './fnirs500-20261103'
+R6 = './fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -1086,9 +1086,7 @@ def commit(pid, stage, tree, base, message):
         if (a.st_dev, a.st_ino, a.st_size) != (b.st_dev, b.st_ino, b.st_size) or b.st_size != size:
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
-    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'Bruno Aristimunha',
-           'GIT_AUTHOR_EMAIL': 'b.aristimunha@gmail.com', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
-           'GIT_COMMITTER_EMAIL': 'b.aristimunha@gmail.com'}
+    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp')}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)

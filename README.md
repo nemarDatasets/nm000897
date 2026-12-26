@@ -1,0 +1,30 @@
+# fNIRS-Respiration-ECG
+
+This BIDS conversion contains raw forehead fNIRS intensities and respiratory task markers for 11 participants. ECG and respiration waveforms remain at the source.
+
+## Source
+
+Adub, Navid (2024). *fNIRS-Respiration-ECG*. Mendeley Data, V1.
+https://data.mendeley.com/datasets/p74nyzt979/1 · https://doi.org/10.17632/p74nyzt979.1
+
+The source is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC-BY-4.0). Please credit the source and identify this conversion when reusing it.
+
+## Recording coverage
+
+All 11 participant folders in the single source archive contribute one continuous SNIRF recording each. The 11 recordings span 3.751 hours at the original 10 Hz. Each combines the unscaled integer intensities from `S1D1_730.txt` and `S1D1_850.txt`. The two amplitude channels represent a single source-detector pair at Fpz measured at 730 and 850 nm. Physical units and measured optode coordinates are unavailable.
+
+The current tree omits the original `data.zip` and all native text files, including acquisition timestamps. The conversion excludes the 11 ECG and respiration tables (`external_sensor.txt`), the 22 derived haemoglobin tables (`S1D1_HbO.txt` and `S1D1_HbR.txt`) and macOS metadata. The SNIRF date and time fields read `unknown`. Earlier commits referenced the original archive.
+
+## Events
+
+`task-breathing` denotes the respiratory task. The 11 `Stimulus.txt` files yield 12 marker pulses. The first pulse in each recording marks `respiratory_task_start`. One additional pulse is labelled `stimulus` because its meaning is unspecified. Durations measure pulse width. The conversion assumes a 10 Hz marker rate because each marker series has two more samples than its intensity series. Onsets subtract the 0.6 s fNIRS delay stated in the source record.
+
+## Protocol and ethics
+
+[Adib et al. (2025)](https://doi.org/10.4103/jmss.jmss_48_24) describe the same Fpz setup, breathing task, lead I AD8232 sensor and chest band. The Oxymap124 system, University of Tehran NIR laboratory attribution and 25 mm separation in the sidecars come from that protocol. The paper reports 15 participants. The archive contains 11, and neither source identifies an individual correspondence between the two groups. The montage derivative uses a template Fpz location.
+
+In Materials and Methods, Participants, the authors report the following for their study.
+
+> The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health.
+
+> All participants were fully informed about the experiment and provided written consent before the commencement of the study.

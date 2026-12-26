@@ -1,8 +1,8 @@
 {
- "nm": "nm000897",
+ "nm": "this-dataset",
  "written_utc": "2026-11-08T16:56:41Z",
  "matched_against": {
-  "repo": "nemarDatasets/nm000897",
+  "repo": "nemarDatasets/this-dataset",
   "branch": "main",
   "sha": "e4184745862916e4b63b7701813a715bc8c78db0",
   "commit_date": "2026-11-05T22:19:25+00:00",
@@ -16,13 +16,13 @@
   "title": "Enhanced Joint Heart and Respiratory Rates Extraction from Functional Near-infrared Spectroscopy Signals Using Cumulative Curve Fitting Approximation",
   "source_kind": "NCBI PMC efetch (OA JATS)",
   "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807",
-  "indexed_text": "text/nm000897__0.txt",
+  "indexed_text": "text/this-dataset__0.txt",
   "kind": "paper",
   "first_author": "Navid Adib",
   "year": 2025,
   "licence_of_this_copy": "creativecommons.org/licenses/by-nc-sa/4.0/",
-  "plain_text": "text/nm000897.txt",
-  "meta": "text/nm000897.meta.json"
+  "plain_text": "text/this-dataset.txt",
+  "meta": "text/this-dataset.meta.json"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks Mendeley p74nyzt979 and https://doi.org/10.4103/jmss.jmss_48_24",
     "quote": "This file contains data from a single fNIRS channel (FpZ) recorded alongside ECG and respiration data during a respiratory task.",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Fp74nyzt979.1 [repository record (DataCite / repository API); paper doi:10.17632/p74nyzt979.1; record > description (Abstract), paragraph 5 of text/nm000897__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17632%2Fp74nyzt979.1 [repository record (DataCite / repository API); paper doi:10.17632/p74nyzt979.1; record > description (Abstract), paragraph 5 of text/this-dataset__9.txt]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "11 sub-* folders (release has 11 subjects)",
     "quote": "Data acquisition includes concurrent recordings of fNIRS, ECG, and respiratory signals were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years.",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    {
     "what": "task",
@@ -54,7 +54,7 @@
     "deposit": "Oxymap124; 1 source, 1 detector; 730/850; 10 Hz",
     "quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    {
     "what": "authors",
@@ -80,7 +80,7 @@
     "value": "NIR laboratory, University of Tehran (in-house)",
     "quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "disagree"
   },
@@ -94,7 +94,7 @@
     "value": "Oxymap124",
     "quote": "In this study, the Oxymap124 fNIRS system of the NIR laboratory of the University of Tehran was employed for data acquisition.",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -114,7 +114,7 @@
     ],
     "quote": "This system uses light sources emitting at wavelengths of 730 nm and 850 nm.",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -128,7 +128,7 @@
     "value": 10,
     "quote": "A sampling rate of 10 Hz was set for data recording.",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -142,7 +142,7 @@
     "value": 1,
     "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system with an inter source-detector distance of 25 mm was utilized",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -153,7 +153,7 @@
     "value": 25,
     "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system with an inter source-detector distance of 25 mm was utilized",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -167,7 +167,7 @@
     "value": "10-20",
     "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -180,7 +180,7 @@
     ],
     "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -193,7 +193,7 @@
     ],
     "quote": "Only one fNIRS channel positioned at the midline (Fpz) on the 10–20 system",
     "location": "Materials and Methods > Data acquisition protocol",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Data acquisition protocol, paragraph 11 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -207,7 +207,7 @@
     "value": 15,
     "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    "verdict": "disagree",
    "note": "the release holds 11"
@@ -219,7 +219,7 @@
     "value": 27,
     "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -230,7 +230,7 @@
     "value": 3.1,
     "quote": "were obtained from a group of 15 healthy adult males and females with an average age of 27 (±3.1) years",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -241,7 +241,7 @@
     "value": "years",
     "quote": "with an average age of 27 (±3.1) years",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -252,7 +252,7 @@
     "value": "adults",
     "quote": "were obtained from a group of 15 healthy adult males and females",
     "location": "Materials and Methods > Participants",
-    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   }
@@ -262,19 +262,19 @@
    "value": "research ethics committees of the University of Tehran, faculty of sport sciences and health",
    "quote": "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health.",
    "location": "Materials and Methods > Participants",
-   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
   },
   "protocol_number": {
    "value": "IR.UT.SPORT.REC.1402.102",
    "quote": "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102",
    "location": "Materials and Methods > Participants",
-   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
   },
   "consent": {
    "value": "written consent from all participants",
    "quote": "All participants were fully informed about the experiment and provided written consent before the commencement of the study.",
    "location": "Materials and Methods > Participants",
-   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/nm000897__0.txt]"
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12105807 [NCBI PMC efetch (OA JATS); paper doi:10.4103/jmss.jmss_48_24; Materials and Methods > Participants, paragraph 10 of text/this-dataset__0.txt]"
   }
  },
  "name_check": {
