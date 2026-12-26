@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS-Respiration-ECG (Adub, 2024)",
-  "description": "This dataset provides raw forehead functional near-infrared spectroscopy (fNIRS) recordings from 11 participants performing a respiratory (breathing) task. It contains continuous single-channel intensity data at 730 and 850 nm from a source-detector pair at Fpz, sampled at 10 Hz, with respiratory task event markers. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release; ECG and respiration waveforms remain at the source.",
-  "methods_description": "One Fpz source-detector pair recorded fNIRS intensities at 730 and 850 nm at 10 Hz during a respiratory task. Event onsets account for the 0.6 s fNIRS delay.",
+  "description": "A BIDS-NIRS conversion of a public forehead functional near-infrared spectroscopy (fNIRS) dataset recorded during a respiratory (breathing) task in 11 participants. It provides continuous single-channel SNIRF recordings at 730 and 850 nm, sampled at 10 Hz from a source-detector pair at Fpz, plus respiratory task event markers. ECG and respiration waveforms and derived haemoglobin tables remain at the original source.",
+  "methods_description": "Raw fNIRS intensities at 730 and 850 nm were recorded at 10 Hz from a single source-detector pair at Fpz during a respiratory task. Task markers from Stimulus.txt files were converted to events, with onsets adjusted for the 0.6 s fNIRS delay stated in the source record. The recordings were converted to SNIRF with BIDS-NIRS sidecars and a template montage.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +16,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -28,7 +29,10 @@
       "term": "forehead"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "heart rate"
+    },
+    {
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -72,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a88ddaae0c64ac7b064751f2a9890cdd22841c936b7be87c7648451cb41583f0"
+  "source_hash": "0b963ed86236fa7974d380a8eb37fe4f374cf397fa7e6d0f93c3b49458e18929"
 }
