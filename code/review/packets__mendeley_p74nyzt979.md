@@ -1,3 +1,5 @@
+Historical conversion review. Equipment and protocol details attributed to Adib et al. describe the paper alone. See the root README for current recording metadata.
+
 # Review packet: mendeley_p74nyzt979
 
 - cid: mendeley:p74nyzt979 | family: txt | census format: txt | device: unknown | licence: CC-BY-4.0 | census hours  | census participants 
@@ -179,7 +181,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 ## Participants
 
 - participants.tsv lists the 11 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- One BIDS subject per release folder data/<n> (n = 1..11, labels zero-padded to two digits). The release has no demographics; the paper reports 15 healthy adults (males and females, mean age 27 +/- 3.1 years), of whom 11 are in the release.
+- The release contains 11 participants. Overlap with the 15 participants described by Adib et al. is undetermined.
 
 ## Conversion
 

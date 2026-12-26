@@ -164,7 +164,7 @@
   },
   "confidence_classes": {
     "stated": "stated by the data release",
-    "paper": "stated by the associated paper",
+    "paper": "Reported for the 15-person study only. Applicability to the 11 deposited recordings is unverified.",
     "device-spec": "from the device specification, not the dataset",
     "software-convention": "from the documented export convention of the software, not the dataset",
     "derived-from-data": "derived from the data, not stated by the release"

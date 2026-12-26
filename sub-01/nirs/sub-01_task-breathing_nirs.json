@@ -6,9 +6,8 @@
   "NIRSDetectorOptodeCount": 1,
   "RecordingDuration": 1234.3,
   "RecordingType": "continuous",
-  "Manufacturer": "NIR laboratory, University of Tehran",
-  "ManufacturersModelName": "Oxymap124",
+  "Manufacturer": "n/a",
   "TaskDescription": "Respiratory task with simultaneous ECG and chest-band respiration recording. Only the fNIRS intensities and stimulus markers were converted.",
-  "NIRSPlacementScheme": "One source-detector pair at Fpz. The related protocol reports a 25 mm separation.",
-  "SNIRFContainerNotes": "Unknown optode coordinates are stored as NaN. Measurement date and time are unknown."
+  "NIRSPlacementScheme": "One source-detector pair at Fpz.",
+  "SNIRFContainerNotes": "Unknown optode coordinates are stored as NaN. Measurement date and time are unknown. ManufacturerName and Model were added during conversion from the 15-person paper and are unverified for these recordings."
 }

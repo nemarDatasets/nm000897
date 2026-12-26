@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `fNIRS-Respiration-ECG`.
+Automated signal quality and feasibility summary for `fNIRS-Respiration-ECG (Adub, 2024)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

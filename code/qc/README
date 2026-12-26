@@ -8,11 +8,11 @@
 - Events: 12 events in 11 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"2": 11}; subjects 11; recordings per subject {"1": 11}.
 - Sources used {"1": 11}, detectors used {"1": 11}, S-D pairs {"1": 11}, wavelengths {"730,850": 11}.
-- Channel types: {"raw": 22}; short channels (pairs per recording): {"0": 11} ({"3D distance < 15 mm": 11}).
+- Channel types: {"raw": 22}; short-channel classification is unavailable because optode coordinates are unknown.
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 22, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.0, "sci_median_of_recordings": 0.981882, "cardiac_frac_median_of_recordings": 0.0659942}.
 - Outliers: 0 recordings, 0 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).

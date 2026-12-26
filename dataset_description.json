@@ -25,9 +25,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Adub, Navid (2024), “fNIRS-Respiration-ECG”, Mendeley Data, V1, doi: 10.17632/p74nyzt979.1.",
+  "HowToAcknowledge": "Adub, Navid (2024), \u201cfNIRS-Respiration-ECG\u201d, Mendeley Data, V1, doi: 10.17632/p74nyzt979.1.",
+  "Version": "1.0.15",
   "EthicsApprovals": [
-    "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health."
-  ],
-  "Version": "1.0.14"
+    "Research Ethics Committees of the University of Tehran, Faculty of Sport Sciences and Health (IR.UT.SPORT.REC.1402.102) \u2014 source: doi:10.4103/jmss.jmss_48_24 (PMC12105807)"
+  ]
 }

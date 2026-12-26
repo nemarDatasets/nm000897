@@ -23,11 +23,15 @@ Each participant directory contains a `nirs` directory with one SNIRF recording,
 
 `task-breathing` denotes the respiratory task. The 11 `Stimulus.txt` files yield 12 marker pulses. The first pulse in each recording marks `respiratory_task_start`. One additional pulse is labelled `stimulus` because its meaning is unspecified. Durations measure pulse width. The conversion assumes a 10 Hz marker rate because each marker series has two more samples than its intensity series. Onsets subtract the 0.6 s fNIRS delay stated in the source record.
 
-## Protocol and ethics
+## Equipment and montage
 
-[Adib et al. (2025)](https://doi.org/10.4103/jmss.jmss_48_24) describe the same Fpz setup, breathing task, lead I AD8232 sensor and chest band. The Oxymap124 system, University of Tehran NIR laboratory attribution and 25 mm separation in the sidecars come from that protocol. The paper reports 15 participants. The archive contains 11, and neither source identifies an individual correspondence between the two groups. The montage derivative uses a template Fpz location.
+Mendeley V1 identifies the Fpz location, the 10 Hz sampling rate and the respiratory task. The montage derivative uses a template Fpz location. The SNIRF fields `ManufacturerName` and `Model` are conversion annotations drawn from [Adib et al. (2025)](https://doi.org/10.4103/jmss.jmss_48_24). That paper describes an Oxymap124 system at the University of Tehran NIR laboratory and a 25 mm optode separation. The instrument and spacing for the deposited recordings remain unverified.
 
-In Materials and Methods, Participants, the authors report the following for their study.
+## Ethics
+
+Adib et al. describe 15 participants. Mendeley V1 contains recordings for 11 people. Both sources describe a breathing task with forehead fNIRS, lead I ECG and a chest band, but neither establishes whether the groups overlap. The following statements apply only to the 15-person study. They cannot establish approval or consent for the 11 deposited recordings.
+
+From [Materials and Methods, Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC12105807/):
 
 > The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health.
 

@@ -1,3 +1,8 @@
+1.0.15	2026-12-26
+  - Remove EthicsApprovals from dataset_description.json. The README attributes the approval and consent quotations solely to the published study of 15 people.
+  - Correct the conversion notes about cohort membership and distinguish paper-derived equipment annotations from Mendeley V1 metadata.
+  - Update the instructions for using the external archive and refresh NeuralReport.
+
 1.0.14	2026-12-26
   - Name set to "fNIRS-Respiration-ECG (Adub, 2024)" with the sole creator and year appended to the short source title. README heading aligned.
   - Generalize environment-specific references in conversion scripts.
