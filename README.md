@@ -1,4 +1,4 @@
-# fNIRS-Respiration-ECG
+# fNIRS-Respiration-ECG (Adub, 2024)
 
 This BIDS conversion contains raw forehead fNIRS intensities and respiratory task markers for 11 participants. ECG and respiration waveforms remain at the source.
 

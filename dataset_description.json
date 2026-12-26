@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS-Respiration-ECG",
+  "Name": "fNIRS-Respiration-ECG (Adub, 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -29,5 +29,5 @@
   "EthicsApprovals": [
     "The experiments in this study have an ethics code of IR.UT.SPORT.REC.1402.102 from the research ethics committees of the University of Tehran, faculty of sport sciences and health."
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
