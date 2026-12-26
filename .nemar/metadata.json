@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS-Respiration-ECG (Adub, 2024)",
-  "description": "A BIDS-NIRS conversion of a public forehead functional near-infrared spectroscopy (fNIRS) dataset recorded during a respiratory (breathing) task in 11 participants. It provides continuous single-channel SNIRF recordings at 730 and 850 nm, sampled at 10 Hz from a source-detector pair at Fpz, plus respiratory task event markers. ECG and respiration waveforms and derived haemoglobin tables remain at the original source.",
-  "methods_description": "Raw fNIRS intensities at 730 and 850 nm were recorded at 10 Hz from a single source-detector pair at Fpz during a respiratory task. Task markers from Stimulus.txt files were converted to events, with onsets adjusted for the 0.6 s fNIRS delay stated in the source record. The recordings were converted to SNIRF with BIDS-NIRS sidecars and a template montage.",
+  "description": "A BIDS-NIRS conversion of a public forehead fNIRS dataset recorded during a respiratory (breathing) task in 11 participants. It provides raw single-channel intensities at 730 and 850 nm sampled at 10 Hz at the Fpz location, along with task event markers. ECG and respiration waveforms remain in the original Mendeley Data deposit.",
+  "methods_description": "Continuous forehead fNIRS was recorded at 10 Hz from one source-detector pair at Fpz at 730 and 850 nm during a respiratory task. The source data were converted to SNIRF with BIDS-NIRS metadata. Marker pulses from the source Stimulus files were converted to events, with onsets corrected for a 0.6 s fNIRS delay.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,13 +26,10 @@
       "term": "breathing task"
     },
     {
-      "term": "forehead"
-    },
-    {
       "term": "heart rate"
     },
     {
-      "term": "BIDS"
+      "term": "forehead"
     }
   ],
   "related_identifiers": [
@@ -76,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0b963ed86236fa7974d380a8eb37fe4f374cf397fa7e6d0f93c3b49458e18929"
+  "source_hash": "e9489a51e3bd40829cd96542b21b2b872c0bb3ae0e148b4fa30d590442cfc7e7"
 }
