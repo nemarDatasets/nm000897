@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS-Respiration-ECG (Adub, 2024)",
-  "description": "A BIDS-NIRS conversion of a public forehead fNIRS dataset recorded during a respiratory (breathing) task in 11 participants. It provides raw single-channel intensities at 730 and 850 nm sampled at 10 Hz at the Fpz location, along with task event markers. ECG and respiration waveforms remain in the original Mendeley Data deposit.",
-  "methods_description": "Continuous forehead fNIRS was recorded at 10 Hz from one source-detector pair at Fpz at 730 and 850 nm during a respiratory task. The source data were converted to SNIRF with BIDS-NIRS metadata. Marker pulses from the source Stimulus files were converted to events, with onsets corrected for a 0.6 s fNIRS delay.",
+  "description": "Raw forehead functional near-infrared spectroscopy (fNIRS) recordings from 11 participants performing a respiratory (breathing) task, converted to BIDS-NIRS from a Mendeley Data deposit. Each participant has one continuous SNIRF recording of a single source-detector pair at Fpz, measured at 730 and 850 nm and sampled at 10 Hz, totaling about 3.75 hours. Task markers are included; the ECG and respiration waveforms and derived haemoglobin tables remain at the source.",
+  "methods_description": "Single-channel forehead fNIRS (Fpz) was recorded at 730 and 850 nm at 10 Hz during a respiratory task, with unscaled integer intensities stored in SNIRF. Event onsets come from Stimulus.txt marker pulses, assuming a 10 Hz marker rate and subtracting a 0.6 s fNIRS delay. The companion paper describes simultaneous lead I ECG and chest-band breathing recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,16 @@
       "term": "respiration"
     },
     {
-      "term": "breathing task"
+      "term": "electrocardiography"
     },
     {
       "term": "heart rate"
     },
     {
-      "term": "forehead"
+      "term": "breathing task"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -60,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "10.19 MB (24 files)"
+    "3.30 MB (12 files)"
   ],
   "formats": [
     ".html",
@@ -73,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e9489a51e3bd40829cd96542b21b2b872c0bb3ae0e148b4fa30d590442cfc7e7"
+  "source_hash": "a8d73025993b47c96f22267687be8ab5b69ccf3fefa9dca81f9bd42d24d2f70d"
 }
