@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000897-blue)](https://doi.org/10.82901/nemar.nm000897)
+
 # fNIRS-Respiration-ECG (Adub, 2024)
 
 This BIDS conversion contains raw forehead fNIRS intensities and respiratory task markers for 11 participants. ECG and respiration waveforms remain at the source.
